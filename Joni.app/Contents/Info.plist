@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>CFBundleIconName</key>
+    <string>AppIcon</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.joni.app</string>
+    <key>CFBundleName</key>
+    <string>Joni</string>
+    <key>CFBundleDisplayName</key>
+    <string>Joni</string>
+    <key>CFBundleVersion</key>
+    <string>1.0</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleExecutable</key>
+    <string>Joni</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>13.0</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Joni needs microphone access for voice commands.</string>
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>Joni needs speech recognition to understand your voice commands.</string>
+    <key>NSScreenCaptureUsageDescription</key>
+    <string>Joni needs screen capture to read your screen content.</string>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>Joni needs to control apps to interact with your screen.</string>
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsArbitraryLoads</key>
+        <true/>
+    </dict>
+</dict>
+</plist>
